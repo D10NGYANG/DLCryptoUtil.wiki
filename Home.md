@@ -1,5 +1,5 @@
 # DLCryptoUtil
-跨平台加密库
+跨平台加密解密库
 
 ## 安装说明
 - [Gradle工程安装说明](Gradle工程安装说明)
