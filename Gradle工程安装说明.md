@@ -11,6 +11,9 @@ repositories {
 打开工程根目录的`build.gradle.kts`文件，修改`dependencies`信息
 ```kotlin
 dependencies {
-    // 加密解密工具，可以使用最新版本号替换动态版本号+
+    // 下面的依赖，根据你的项目情况选择其中一个即可。
+    // 加密解密工具(跨平台版本)，可以使用最新版本号替换动态版本号+
     implementation("com.github.D10NGYANG:DLCryptoUtil:+")
+    // 加密解密工具(JVM版本)，可以使用最新版本号替换动态版本号+
+    implementation("com.github.D10NGYANG:DLCryptoUtil-jvm:+")
 }
