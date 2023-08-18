@@ -1,6 +1,3 @@
-- [RSA](#RSA)
-- [AES](#AES)
-
 ## RSA
 ### 1、创建密钥对
 ```kotlin
@@ -103,4 +100,13 @@ fun aesDecrypt(
     key: String,
     iv: String? = null
 ): String
+```
+
+## Base64
+```kotlin
+// Base64编码
+fun String.encodeBase64(): String
+
+// Base64解码
+fun String.decodeBase64(): String
 ```
