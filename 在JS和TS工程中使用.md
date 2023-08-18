@@ -1,5 +1,6 @@
 - [RSA](#RSA)
 - [AES](#AES)
+- [Base64](#Base64)
 
 ## RSA
 ### 1、生成密钥对
@@ -106,4 +107,19 @@ console.log('Encrypted:', encryptedData);
  */
 const decryptedData = DLCrypto.aesDecrypt(encryptedData, DLCrypto.AESMode.ECB, DLCrypto.AESFillMode.PKCS7Padding, key, iv);
 console.log('Decrypted:', decryptedData);
+```
+
+## Base64
+```js
+const DLCrypto = require('dl-crypto-util').com.d10ng.crypto;
+
+const content = "1qaz2wsx3edc4rfv";
+
+// Base64编码
+const base64Encoded = DLCrypto.encodeBase64(content);
+console.log('Base64 encoded:', base64Encoded);
+
+// Base64解码
+const base64Decoded = DLCrypto.decodeBase64(base64Encoded);
+console.log('Base64 decoded:', base64Decoded);
 ```
