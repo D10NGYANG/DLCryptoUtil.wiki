@@ -1,5 +1,6 @@
 - [RSA](#RSA)
 - [AES](#AES)
+- [Base64](#Base64)
 
 ## RSA
 ### 1、创建密钥对
@@ -93,4 +94,14 @@ String encrypted2 = AESKt.aesEncrypt(content, AESMode.ECB, AESFillMode.PKCS7Padd
 String decrypted = AESKt.aesDecrypt(encrypted, AESMode.CBC, AESFillMode.PKCS7Padding, key, iv);
 // 解密 AES/ECB/PKCS7Padding
 String decrypted2 = AESKt.aesDecrypt(encrypted2, AESMode.ECB, AESFillMode.PKCS7Padding, key, iv);
+```
+
+## Base64
+
+```java
+String content = "Hello World!";
+// Base64 编码
+String encoded = Base64Kt.encodeBase64(content);
+// Base64 解码
+String decoded = Base64Kt.decodeBase64(encoded);
 ```
