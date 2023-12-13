@@ -106,5 +106,6 @@ String decoded = Base64Kt.decodeBase64(encoded);
 
 ```java
 String content = "Hello World!";
+// 输出32位小写的16进制加密数据
 String encoded = MD5Kt.md5(content);
 ```
