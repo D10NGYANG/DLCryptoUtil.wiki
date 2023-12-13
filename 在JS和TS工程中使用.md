@@ -124,5 +124,6 @@ console.log('Base64 decoded:', base64Decoded);
 ```js
 const DLCrypto = require('dl-crypto-util').com.d10ng.crypto;
 const content = "1qaz2wsx3edc4rfv";
+// 输出32位小写的16进制加密数据
 const encoded = DLCrypto.md5(content);
 ```
