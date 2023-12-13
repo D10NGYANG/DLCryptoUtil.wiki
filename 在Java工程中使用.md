@@ -101,3 +101,10 @@ String encoded = Base64Kt.encodeBase64(content);
 // Base64 解码
 String decoded = Base64Kt.decodeBase64(encoded);
 ```
+
+## MD5
+
+```java
+String content = "Hello World!";
+String encoded = MD5Kt.md5(content);
+```
