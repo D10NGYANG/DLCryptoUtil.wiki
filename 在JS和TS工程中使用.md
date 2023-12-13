@@ -119,3 +119,10 @@ console.log('Base64 encoded:', base64Encoded);
 const base64Decoded = DLCrypto.decodeBase64(base64Encoded);
 console.log('Base64 decoded:', base64Decoded);
 ```
+
+## MD5
+```js
+const DLCrypto = require('dl-crypto-util').com.d10ng.crypto;
+const content = "1qaz2wsx3edc4rfv";
+const encoded = DLCrypto.md5(content);
+```
