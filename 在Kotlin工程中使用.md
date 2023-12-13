@@ -110,3 +110,9 @@ fun String.encodeBase64(): String
 // Base64解码
 fun String.decodeBase64(): String
 ```
+
+## MD5
+```kotlin
+// 输出32位小写的16进制加密数据
+fun md5(data: String): String
+```
